@@ -1290,10 +1290,10 @@ int main()
     sf::SoundBuffer laneSoundBuffer3;
 
     bool laneSoundLoaded[4] = {
-        laneSoundBuffer0.loadFromFile("pakad-mc.mp3"),
-        laneSoundBuffer1.loadFromFile("aree-cid.mp3"),
-        laneSoundBuffer2.loadFromFile("cid-maiya-chood.mp3"),
-        laneSoundBuffer3.loadFromFile("cid-aak-bar-mil-jabeta.mp3")
+        laneSoundBuffer0.loadFromFile("ghost_chase_abdullah.mp3"),
+        laneSoundBuffer1.loadFromFile("hamza_chase_audio.mp3"),
+        laneSoundBuffer2.loadFromFile("hamza_chase_audio_1.mp3"),
+        laneSoundBuffer3.loadFromFile("hamza_chase_audio_2.mp3")
     };
 
     sf::Sound laneWarningSound0(laneSoundBuffer0);
@@ -1305,9 +1305,10 @@ int main()
         &laneWarningSound2, &laneWarningSound3
     };
 
-    const char laneSoundFiles[4][40] = {
-        "pakad-mc.mp3", "aree-cid.mp3",
-        "cid-maiya-chood.mp3", "cid-aak-bar-mil-jabeta.mp3"
+    const char laneSoundFiles[4][70] = {
+        "ghost_chase_abdullah.tmp", 
+        "hamza_chase_audio.mp3",
+        "hamza_chase_audio_1.mp3", "hamza_chase_audio_2.mp3"
     };
     for (int i = 0; i < 4; i++)
         if (!laneSoundLoaded[i])
@@ -1320,9 +1321,9 @@ int main()
     sf::SoundBuffer deathSoundBuffer2;
 
     bool deathSoundLoaded[3] = {
-        deathSoundBuffer0.loadFromFile("ghost3.mp3.mpeg"),
-        deathSoundBuffer1.loadFromFile("cid-acp-pradhuman-fasi.mp3"),
-        deathSoundBuffer2.loadFromFile("cid-ke-bakchodi.mp3")
+        deathSoundBuffer0.loadFromFile("hamza_game_over.mp3"),
+        deathSoundBuffer1.loadFromFile("rayan_game_over.mp3"),
+        deathSoundBuffer2.loadFromFile("hamza_game_over_1.mp3")
     };
 
     sf::Sound deathSound0(deathSoundBuffer0);
@@ -1333,8 +1334,8 @@ int main()
     };
 
     const char deathSoundFiles[3][48] = {
-        "ghost3.mp3.mpeg", "cid-acp-pradhuman-fasi.mp3",
-        "cid-ke-bakchodi.mp3"
+        "hamza_game_over.mp3", "rayan_game_over.mp3",
+        "hamza_game_over_1.mp3"
     };
     for (int i = 0; i < 3; i++)
         if (!deathSoundLoaded[i])

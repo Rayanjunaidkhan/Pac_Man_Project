@@ -1,3 +1,5 @@
 rayan2 1
 rayan 0
 water 0
+PLAYER 0
+dd 0
